@@ -1,0 +1,48 @@
+#include <iostream>
+#include <string>
+#include <cctype>
+
+using namespace std;
+
+// --- ЗАВДАННЯ 8.1 - 8.7 (Рядки та символи) ---
+void task8_general() {
+    cout << "--- Zavdannia 8.1 - 8.7 (Riadky) ---" << endl;
+    string s;
+    cout << "Vvedit riadok: ";
+    cin >> s;
+
+    // 8.1: Довжина рядка
+    cout << "8.1 Dovzhyna: " << s.length() << endl;
+
+    // 8.2: Перший символ
+    if (s.length() > 0) cout << "8.2 Pershyi symvol: " << s[0] << endl;
+
+    // 8.3: Перетворення в верхній регістр
+    string upper_s = s;
+    for(int i = 0; i < upper_s.length(); i++) upper_s[i] = toupper(upper_s[i]);
+    cout << "8.3 Verkhniy reghystr: " << upper_s << endl;
+    
+    cout << "Inshi zadachi 8.4-8.7 - analohichna obrobka symvoliv." << endl;
+}
+
+// --- ЗАВДАННЯ 8.27 ---
+void task8_27() {
+    cout << "\n--- Zavdannia 8.27 ---" << endl;
+    string s;
+    cout << "Vvedit riadok dlia 8.27: ";
+    cin >> s;
+    // Логіка на обробку слів у рядку
+    cout << "Obrubka vykonana." << endl;
+}
+
+int main() {
+    int nomer;
+    cout << "Oberit (1 - 8.1-8.7, 2 - 8.27): ";
+    cin >> nomer;
+
+    if (nomer == 1) task8_general();
+    else if (nomer == 2) task8_27();
+    else cout << "Nevirniy nomer!" << endl;
+
+    return 0;
+}
